@@ -1,69 +1,90 @@
-# React + TypeScript + Vite
+📌 Users Management App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple CRUD application built with React + Redux Toolkit + TypeScript + TailwindCSS + Axios + Vite.
+The app allows managing users (Create – Read – Update – Delete) connected to an external API.
 
-Currently, two official plugins are available:
+🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+🔹 Display Users in a styled table.
 
-## Expanding the ESLint configuration
+🔹 Add New User with email validation.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+🔹 Update User (Optimistic Update without re-fetch).
 
-```js
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+🔹 Delete User easily.
 
-      // Remove tseslint.configs.recommended and replace with this
-      ...tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      ...tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      ...tseslint.configs.stylisticTypeChecked,
+🔹 Loading State while fetching data.
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+🔹 Error Handling for failed requests.
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+🛠️ Tech Stack
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+⚛️ React 18
 
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+🎯 TypeScript
+
+🎨 TailwindCSS
+
+📦 Redux Toolkit for state management
+
+🌐 Axios for API calls
+
+⚡ Vite as a build tool
+
+📂 Project Structure
+src/
+│── App.tsx            # Main app file
+│── Form.tsx           # Form to add a new user
+│── Table.tsx          # Table to view/edit/delete users
+│── APi/api.ts         # API base URL
+│── Store/             # Redux store & slices
+│── index.css          # Tailwind styles
+
+⚡ Installation & Setup
+
+Clone the repo:
+
+git clone https://github.com/your-username/users-management-app.git
+cd users-management-app
+
+
+Install dependencies:
+
+npm install
+
+
+Run the development server:
+
+npm run dev
+
+🌐 API Endpoints
+
+The app connects to an API that returns JSON data:
+
+GET /users → Get all users
+
+POST /users → Add a new user
+
+GET /users/:id → Get a single user
+
+PUT /users/:id → Update user
+
+DELETE /users/:id → Delete user
+
+🖼️ Screenshots
+🔹 Users Table
+
+(Insert screenshot here)
+
+🔹 Add User Form
+
+(Insert screenshot here)
+
+🔹 Edit User
+
+(Insert screenshot here)
+
+👨‍💻 Author
+
+Ali
+Frontend Developer passionate about React, Tailwind, and Redux.
